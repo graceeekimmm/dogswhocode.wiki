@@ -18,14 +18,12 @@ Background:
  	| Kevin     | 2   | dog_type_2    | null             | ... |
   	| Sanchez   | 7   | dog_type_3    | 5-Mar-2015       | ... |
  	| Munar     | 10  | dog_type_4    | 12-July-2016     | ... |
-
   	Given I am on the Family Dog Rescue home page
 
 Scenario: change vaccination date to an earlier date
 	
-Given that today is "February 24, 2015"
-	
-       Given I select "Bryan" within the dog list
+        Given that today is "February 24, 2015"
+        Given I select "Bryan" within the dog list
         And I press "edit info"
 	Given I update "vaccination date" to February 26, 2015
 	And I press "save"
