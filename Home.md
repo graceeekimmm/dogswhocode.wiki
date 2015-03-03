@@ -1,1 +1,1 @@
-Welcome to the dogswhocode wiki!
+Welcome to the dogswhocode (group 30) wiki!
